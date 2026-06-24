@@ -1,0 +1,37 @@
+[
+    {
+        "query_id": 30,
+        "query": "Nama lengkap : GUSTI SINGGIHARJA BIN SOLCHAN AFFANDI 2. Tempat lahir : Malang 3. Umur/Tanggal lahir : 28 Tahun / 30 Mei 1997 4. Jenis kelamin : Laki-laki 5. Kebangsaan : Indonesia 6. Tempat tinggal : Dusun Sumbergondo RT. 026 RW. 008 Desa Waturejo Kec. Ngantang Kab. Malang 7. Agama : Islam 8. Pekerjaan : Wiraswasta Terdakwa Gusti Singgiharja Bin Solchan Affandi ditahan dalam tahanan rutan berdasarkan surat perintah / penetapan oleh: 1. Penyidik : sejak tanggal 14 Juni 2025 sampai dengan tanggal ",
+        "ground_truth_pasal": "Pasal 114 Ayat (1)"
+    },
+    {
+        "query_id": 16,
+        "query": "Nama lengkap : MUCHAMAD ALFAN ARIF BIN MOCHAMAD ARIS HANAFI; 2. Tempat lahir : Malang; 3. Umur/Tanggal lahir : 21 tahun/27 Juni 2004; 4. Jenis kelamin : Laki-laki; 5. Kewarganegaraan : Indonesia; 6. Tempat tinggal : Jalan Tebo Utara 61 RT 006 RW 001, Kelurahan Mulyorejo, Kecamatan Sukun, Kota Malang atau Jalan S. Supriyadi IX Blok C Nomor 3, Kecamatan Sukun, Kota Malang (Kost); 7. Agama : Islam; 8. Pekerjaan : Karyawan Swasta; Terdakwa ditangkap pada tanggal 29 Juni 2025 berdasarkan Surat Perint",
+        "ground_truth_pasal": "Pasal 114 Ayat (2)"
+    },
+    {
+        "query_id": 25,
+        "query": "Nama lengkap : Joy Albert Emiliano Emanuel 2. Tempat lahir : Malang 3. Umur/Tanggal lahir : 24/2 April 2001 4. Jenis kelamin : Laki-laki 5. Kebangsaan : Indonesia 6. Tempat tinggal : Dsn. Krajan RT. 010 RW. 002 Ds. Gadingkulon Kec. Dau Kab. Malang 7. Agama : Kristen 8. Pekerjaan : Pelajar/Mahasiswa Terdakwa Joy Albert Emiliano Emanuel ditahan dalam tahanan rutan oleh: 1. Penyidik sejak tanggal 20 Agustus 2025 sampai dengan tanggal 8 September 2025 2. Penyidik Perpanjangan Oleh Penuntut Umum seja",
+        "ground_truth_pasal": "Pasal 114 Ayat (1)"
+    },
+    {
+        "query_id": 18,
+        "query": "Nama lengkap : Andry Febrianto Bin Sudjito (alm) 2. Tempat lahir : Malang 3. Umur/Tanggal lahir : 39 Tahun/4 Februari 1986 4. Jenis kelamin : Laki-laki 5. Kebangsaan : Indonesia 6. Tempat tinggal : Jl. Bromo ll/38 RT. 015 RW. 008 Kel. Oro-Oro Dowo Kec. Klojen Kota Malang dan bertempat tinggal di rumah Jl. Bareng Raya II No. 285 M RT. 001 RW. 008 Kel. Bareng Kec. Klojen Kota Malang 7. Agama : Islam 8. Pekerjaan : Sopir Terdakwa Andry Febrianto Bin Sudjito (alm) ditahan dalam tahanan rutan oleh: 1",
+        "ground_truth_pasal": "Pasal 114 Ayat (2)"
+    },
+    {
+        "query_id": 9,
+        "query": "Nama lengkap : ALFANDRI SETYAWAN als. SAIMO Bin SUMADI; 2. Tempat lahir : Malang; 3. Umur/tanggal lahir : 22 Tahun / 20 Agustus 2003; 4. Jenis Kelamin : Laki-laki; 5. Kebangsaan : Indonesia; 6. Tempat tinggal : Jln. Tirto Utomo Gg. VIII No.19 RT. 003 RW.003 Kel/ Desa. Landungsari Kecamatan Dau Kab. Malang; 7. Agama : Islam; 8. Pekerjaan : Pelajar/mahasiswa / Tour Guide dan Fotografer; Terdakwa ditahan dalam tahanan Rutan oleh : 1. Penyidik sejak tanggal 20 Mei 2025 sampai dengan tanggal 8 Juni 2",
+        "ground_truth_pasal": "Pasal 111 Ayat (2)"
+    },
+    {
+        "query_id": 10,
+        "query": "Nama lengkap : SYAIFUL RAMADHAN BIN SUGIG ADI WIJAYA 2. Tempat lahir : Malang 3. Umur/Tanggal lahir : 36 Tahun / 28 April 1989 4. Jenis kelamin : Laki-laki 5. Kebangsaan : Indonesia 6. Tempat tinggal : Jl. Kol Sugiono V C/8 RT. 005 RW. 003 Kel. Mergosono Kec. Kedungkandang Kota Malang 7. Agama : Islam 8. Pekerjaan : Belum/tidak bekerja Terdakwa Syaiful Ramadhan Bin Sugig Adi Wijaya ditahan dalam tahanan rutan berdasarkan surat perintah / penetapan oleh: 1. Penyidik : sejak tanggal 20 Juni 2025 s",
+        "ground_truth_pasal": "Pasal 114 Ayat (2)"
+    },
+    {
+        "query_id": 31,
+        "query": "Nama lengkap : Aryasatya Tanjung Pratama Bin Dody Susantyoko 2. Tempat lahir : Malang 3. Umur/Tanggal lahir : 23 Tahun / 4 April 2002 4. Jenis kelamin : Laki-laki 5. Kebangsaan : Indonesia 6. Tempat tinggal : Kos Jl. Sasando No. 12 Kel. Tunggulwulung Kec. Lowokwaru Kota Malang atau Perum Tirtasani Estate Blok H2-10 RT. 002 RW. 016 Desa Ngenep Kec. Karangploso Kab. Malang. 7. Agama : Islam 8. Pekerjaan : Karyawan swasta Terdakwa Aryasatya Tanjung Pratama Bin Dody Susantyoko ditahan dalam tahanan ",
+        "ground_truth_pasal": "Pasal 114 Ayat (1)"
+    }
+]
